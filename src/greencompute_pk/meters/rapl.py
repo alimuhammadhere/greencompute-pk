@@ -25,7 +25,9 @@ from pathlib import Path
 from greencompute_pk.meters.base import EnergyMeter, MeterError, MeterReading, MeterUnavailable
 
 DEFAULT_ROOT = Path("/sys/class/powercap")
-_PKG_RE = re.compile(r"^intel-rapl:\d+$")
+# Real sysfs uses "intel-rapl:<n>"; the hyphen form is accepted so the
+# fake-sysfs tests can run on Windows, where ":" is illegal in paths.
+_PKG_RE = re.compile(r"^intel-rapl[:\-]\d+$")
 MICROJOULES_PER_JOULE = 1_000_000.0
 
 
