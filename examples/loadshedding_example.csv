@@ -1,0 +1,4 @@
+start,end,label
+2026-12-27T10:00:00,2026-12-27T13:00:00,Feeder A — scheduled shutdown
+2026-12-27T19:00:00,2026-12-27T21:30:00,Evening peak load-shedding
+2026-12-28T14:00:00,2026-12-28T15:30:00,Maintenance window

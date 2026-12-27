@@ -1,0 +1,43 @@
+{
+  "schema": "greencompute-pk/pak-mix/1",
+  "data_version": "1.0.0",
+  "retrieved": "2026-12-26",
+  "country": "Pakistan",
+  "iso_code": "PK",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "attribution": "Ember (ember-energy.org), Yearly Electricity Data, licensed under CC BY 4.0.",
+  "source_url": "https://ember-energy.org/data/yearly-electricity-data/",
+  "note": "Share of generation by source, %. 'all_other_renewables' are merged for display. 2025 solar (21.4%) is dominated by rooftop/net-metered PV, which NEPRA's utility-scale reporting (~1 TWh FY24) does not capture — do not mix Ember and NEPRA figures in one calculation.",
+  "years": {
+    "2024": {
+      "generation_twh": 151,
+      "demand_twh": 152,
+      "power_sector_emissions_mtco2": 50.5,
+      "mix_percent": {
+        "gas": 28.0,
+        "hydro": 25.4,
+        "nuclear": 15.3,
+        "coal": 13.4,
+        "solar": 13.1,
+        "wind": 2.1,
+        "other_fossil": 2.2,
+        "bioenergy": 0.5
+      }
+    },
+    "2025": {
+      "generation_twh": 171,
+      "demand_twh": 172,
+      "power_sector_emissions_mtco2": 52.7,
+      "mix_percent": {
+        "hydro": 23.1,
+        "gas": 23.0,
+        "solar": 21.4,
+        "coal": 14.5,
+        "nuclear": 14.0,
+        "wind": 2.2,
+        "other_fossil": 1.5,
+        "bioenergy": 0.4
+      }
+    }
+  }
+}

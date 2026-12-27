@@ -1,0 +1,26 @@
+site_name: GreenCompute-PK
+site_description: Energy & estimated carbon footprint measurement for Python/ML workloads on Pakistan's grid
+site_author: GreenCompute-PK contributors
+docs_dir: docs
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: green
+    accent: teal
+  features:
+    - navigation.sections
+    - search.suggest
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - Grid data & sources: data-sources.md
+  - Methodology: methodology.md
+  - Phase 0 research notes: PHASE0_RESEARCH.md
+  - FAQ: faq.md
+markdown_extensions:
+  - admonition
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true

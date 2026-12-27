@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use GreenCompute-PK in your work, please cite it as below."
+title: "GreenCompute-PK: energy and estimated carbon footprint measurement for Python/ML workloads on Pakistan's grid"
+type: software
+authors:
+  - family-names: Muhammad
+    given-names: Ali
+    affiliation: "SZABIST University, Islamabad"
+repository-code: "https://github.com/alimuhammadhere/greencompute-pk"
+url: "https://github.com/alimuhammadhere/greencompute-pk"
+license: MIT
+version: 0.1.0
+keywords:
+  - carbon-footprint
+  - energy-measurement
+  - pakistan
+  - sustainability
+  - machine-learning
+abstract: >-
+  An open-source Python library and CLI that measures the energy use and
+  estimated carbon footprint of code and ML training runs using
+  Pakistan-specific grid assumptions (Ember modeled data, CC BY 4.0),
+  labels every number measured or estimated, and recommends the
+  lowest-carbon time window to run heavy jobs, with optional
+  load-shedding avoidance.
