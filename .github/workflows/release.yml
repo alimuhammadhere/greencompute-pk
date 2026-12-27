@@ -1,0 +1,45 @@
+name: Release to PyPI (trusted publishing)
+
+# Tag a release:  git tag v0.1.0 && git push origin v0.1.0
+# Prerequisites (one-time, on PyPI):
+#   1. Create the project "greencompute-pk" on PyPI (or reserve via TestPyPI first).
+#   2. Add a "pending publisher": PyPI, Your projects, Publishing, add GitHub publisher
+#      with owner alimuhammadhere, repository greencompute-pk, workflow release.yml,
+#      environment "pypi".
+#   3. Create a GitHub environment named "pypi" with required reviewers if desired.
+# No API tokens are stored in this repo. That is deliberate.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install build
+      - run: python -m build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
